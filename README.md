@@ -1,2 +1,2 @@
 # Practice
-This is a Practice for git
+This is a Practice for github
